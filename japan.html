@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Japan | Illusventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Japan</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="countries.html">Countries</a>
+      <a href="blog.html">Blog</a>
+      <a href="tips.html">Travel Tips</a>
+    </nav>
+  </header>
+  <section class="wonders">
+    <div class="wonder-card">
+      <img src="https://www.datocms-assets.com/101439/1703136003-beautiful-mountain-of-japan-mount-fuji.webp?auto=format&fit=crop&h=800&w=1200" alt="Mount Fuji" />
+      <h3>Mount Fuji</h3>
+      <p>Japan’s tallest and most iconic mountain, revered for its symmetrical beauty and spiritual significance.</p>
+      <button onclick="toggleInfo('fuji')">More Info</button>
+      <div id="fuji" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> Mount Fuji is a stratovolcano that last erupted in 1707 and is still considered active.</li>
+          <li><strong>History:</strong> Fuji has been a sacred site for centuries, central to Shinto and Buddhist beliefs. It became a UNESCO World Heritage Site in 2013 and has inspired countless artworks, including Hokusai’s famous woodblock prints.</li>
+          <li><strong>Tip:</strong> Visit during cherry blossom season for breathtaking views.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Fuji View Hotel</strong> – 2.1 km  
+            <br>⭐ 4.5 | 💰 From $160/night  
+          </li>
+          <li>
+            <strong>Kozantei Ubuya</strong> – 1.8 km  
+            <br>⭐ 4.7 | 💰 From $220/night  
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://www.eclectickim.com/wp-content/uploads/2023/07/eclectickimdotcom-DSC_2051.jpg" alt="Fushimi Inari Shrine" />
+      <h3>Fushimi Inari Shrine</h3>
+      <p>Famous for its thousands of vermilion torii gates that wind through the forested hills of Kyoto.</p>
+      <button onclick="toggleInfo('inari')">More Info</button>
+      <div id="inari" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The shrine has over 10,000 torii gates, each donated by individuals or businesses for good fortune.</li>
+          <li><strong>History:</strong> Founded in 711, Fushimi Inari is the head shrine of Inari, the Shinto god of rice and prosperity. It became an imperial shrine in 942 and features the iconic Romon Gate built by Toyotomi Hideyoshi in 1589.</li>
+          <li><strong>Tip:</strong> Go early in the morning to avoid crowds and enjoy the peaceful hike.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Hotel Ethnography Fushimi</strong> – 0.4 km  
+            <br>⭐ 4.6 | 💰 From $130/night  
+          </li>
+          <li>
+            <strong>Kyoto Uji Hanayagi</strong> – 0.6 km  
+            <br>⭐ 4.4 | 💰 From $110/night  
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://travel.rakuten.com/contents/sites/contents/files/styles/max_1300x1300/public/2024-06/arashiyama-bamboo-forest_5.jpg?itok=x2hY_wdu" alt="Arashiyama Bamboo Grove" />
+      <h3>Arashiyama Bamboo Grove</h3>
+      <p>Enchanting bamboo forest in Kyoto that offers a serene and otherworldly walking experience.</p>
+      <button onclick="toggleInfo('arashiyama')">More Info</button>
+      <div id="arashiyama" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The sound of wind through the bamboo is one of Japan’s “100 Soundscapes”.</li>
+          <li><strong>History:</strong> Dating back to the Heian period (794–1185), Arashiyama was a retreat for aristocrats. The grove is near Tenryu-ji Temple, a UNESCO World Heritage Site, and the Nonomiya Shrine.</li>
+          <li><strong>Tip:</strong> Visit early morning or late afternoon for fewer crowds and magical lighting.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Ryokan Hanaikada</strong> – 0.3 km  
+            <br>⭐ 4.3 | 💰 From $140/night  
+          </li>
+          <li>
+            <strong>Suiran, a Luxury Collection Hotel</strong> – 0.5 km  
+            <br>⭐ 4.6 | 💰 From $280/night  
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Illustrisimo | Midterm Act 1 - Travel Theme </p>
+  </footer>
+
+  <script>
+    function toggleInfo(id) {
+      const info = document.getElementById(id);
+      info.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

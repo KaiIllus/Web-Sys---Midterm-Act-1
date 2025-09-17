@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Australia | Illusventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Australia</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="countries.html">Countries</a>
+      <a href="blog.html">Blog</a>
+      <a href="tips.html">Travel Tips</a>
+    </nav>
+  </header>
+
+  <section class="wonders">
+    <div class="wonder-card">
+      <img src="https://cdn-imgix.headout.com/tour/20072/TOUR-IMAGE/d85280d5-3c4f-4f54-bd7a-6fc5cc68597f-10732-sydney-sydney-and-bondi-tour-with-sydney-opera-house-tour-01.jpg?auto=format&w=1051.2&h=540&q=90&fit=fit" alt="Sydney Opera House" />
+      <h3>Sydney Opera House</h3>
+      <p>Iconic architectural marvel on Sydney Harbour, known for world-class performances and stunning views.</p>
+      <button onclick="toggleInfo('sydney')">More Info</button>
+      <div id="sydney" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The roof design was inspired by orange slices.</li>
+          <li><strong>History:</strong> Designed by Danish architect Jørn Utzon, the Opera House opened in 1973 and became a UNESCO World Heritage Site in 2007.</li>
+          <li><strong>Tip:</strong> Book a sunset cruise for the best views.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Sir Stamford Hotel</strong> – 0.3 km  
+            <br>⭐ 4.6 | 💰 From $210/night
+          </li>
+          <li>
+            <strong>Sydney Harbour YHA</strong> – 0.5 km  
+            <br>⭐ 4.4 | 💰 From $95/night
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://www.fitzroyisland.com/wp-content/uploads/2020/12/What-You-Need-to-Know-Before-Visiting-Australias-Great-Barrier-Reef-703x469.jpg" alt="Great Barrier Reef" />
+      <h3>Great Barrier Reef</h3>
+      <p>World’s largest coral reef system, offering unforgettable snorkeling, diving, and marine life experiences.</p>
+      <button onclick="toggleInfo('reef')">More Info</button>
+      <div id="reef" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> It is visible from space!</li>
+          <li><strong>History:</strong> Formed over millions of years, the reef is home to 2,900 reefs and 900 islands. Aboriginal peoples have lived near and used the reef for over 40,000 years.</li>
+          <li><strong>Tip:</strong> Take a guided boat tour from your dock.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Hilton Cairns</strong> – 1.3 km  
+            <br>⭐ 4.5 | 💰 From $180/night
+          </li>
+          <li>
+            <strong>Cairns Coral Stay</strong> – 1.6 km  
+            <br>⭐ 4.2 | 💰 From $110/night
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://cdn.ulurutoursaustralia.com.au/wp-content/uploads/2024/10/What-gives-Uluru-its-red-colour.jpg" alt="Uluru" />
+      <h3>Uluru</h3>
+      <p>Majestic sandstone monolith in the heart of the Outback, sacred to Indigenous Australians and stunning at sunset.</p>
+      <button onclick="toggleInfo('uluru')">More Info</button>
+      <div id="uluru" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> It is over 600 million years old.</li>
+          <li><strong>History:</strong> Uluru is sacred to the Anangu people, who have lived in the region for over 30,000 years. It was returned to its Traditional Owners in 1985 and is now jointly managed with Parks Australia.</li>
+          <li><strong>Tip:</strong> Join a guided walk with an Indigenous Anangu guide.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Sails in the Desert</strong> – 1.2 km  
+            <br>⭐ 4.6 | 💰 From $240/night
+          </li>
+          <li>
+            <strong>Outback Pioneer Lodge</strong> – 1.5 km  
+            <br>⭐ 4.3 | 💰 From $130/night
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Illustrisimo | Midterm Act 1 - Travel Theme </p>
+  </footer>
+
+  <script>
+    function toggleInfo(id) {
+      const info = document.getElementById(id);
+      info.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

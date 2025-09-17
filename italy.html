@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Italy | Illusventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Italy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="countries.html">Countries</a>
+      <a href="blog.html">Blog</a>
+      <a href="tips.html">Travel Tips</a>
+    </nav>
+  </header>
+  <section class="wonders">
+    <div class="wonder-card">
+      <img src="https://cdn.britannica.com/36/162636-050-932C5D49/Colosseum-Rome-Italy.jpg?w=1000" alt="Colosseum" />
+      <h3>Colosseum</h3>
+      <p>Rome’s ancient amphitheater, once the site of gladiator battles, now a symbol of Italy’s imperial past.</p>
+      <button onclick="toggleInfo('colosseum')">More Info</button>
+      <div id="colosseum" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The Colosseum could seat up to 50,000 spectators and hosted 100 days of games at its opening.</li>
+          <li><strong>History:</strong> Built between 70–80 CE under Emperor Vespasian and completed by his son Titus, the Colosseum was a marvel of Roman engineering, featuring underground chambers and trapdoors for dramatic spectacles.</li>
+          <li><strong>Tip:</strong> Book a guided underground tour to explore the hypogeum and arena floor.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Hotel Palazzo Manfredi</strong> – 0.2 km  
+            <br>⭐ 4.8 | 💰 From $320/night
+          </li>
+          <li>
+            <strong>Mercure Roma Centro Colosseo</strong> – 0.3 km  
+            <br>⭐ 4.4 | 💰 From $180/night
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/1920px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg" alt="Venice Canals" />
+      <h3>Venice Canals</h3>
+      <p>Romantic waterways winding through the floating city of Venice, lined with historic buildings and gondolas.</p>
+      <button onclick="toggleInfo('venice')">More Info</button>
+      <div id="venice" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> Venice has over 150 canals and 400 bridges connecting its 100+ islands.</li>
+          <li><strong>History:</strong> The Grand Canal dates back to Roman times and became Venice’s main artery for trade and culture. Palaces lining the canal reflect Gothic, Renaissance, and Baroque styles.</li>
+          <li><strong>Tip:</strong> Take a gondola ride at sunset or attend the Regata Storica in September for a historic boat parade.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Hotel Danieli</strong> – 0.4 km  
+            <br>⭐ 4.7 | 💰 From $350/night
+          </li>
+          <li>
+            <strong>Ca’ Sagredo Hotel</strong> – 0.5 km  
+            <br>⭐ 4.6 | 💰 From $280/night
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://media.cnn.com/api/v1/images/stellar/prod/230809122102-01-leaning-tower-pisa-850-top-restricted.jpg?c=16x9&q=h_653,w_1160,c_fill/f_avif" alt="Leaning Tower of Pisa" />
+      <h3>Leaning Tower of Pisa</h3>
+      <p>World-famous architectural anomaly that tilts due to unstable foundation soil, yet remains a beloved landmark.</p>
+      <button onclick="toggleInfo('pisa')">More Info</button>
+      <div id="pisa" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The tower began leaning during construction in the 1170s and now tilts about 4 degrees.</li>
+          <li><strong>History:</strong> Built as a bell tower for Pisa’s cathedral, construction spanned nearly 200 years. Stabilization efforts in the 1990s reduced its lean and saved it from collapse.</li>
+          <li><strong>Tip:</strong> Climb the 294 steps to the top for panoramic views of Pisa and the Square of Miracles.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Hotel Relais Dell'Orologio</strong> – 0.3 km  
+            <br>⭐ 4.3 | 💰 From $150/night
+          </li>
+          <li>
+            <strong>Hotel Pisa Tower</strong> – 0.2 km  
+            <br>⭐ 4.5 | 💰 From $120/night
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>Created by Illustrisimo | Midterm Act 1 - Travel Theme </p>
+  </footer>
+  <script>
+    function toggleInfo(id) {
+      const info = document.getElementById(id);
+      info.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

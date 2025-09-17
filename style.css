@@ -1,0 +1,466 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f0ec; /* linen beige */
+  color: #3e3e3e; /* charcoal */
+  line-height: 1.8;
+  padding: 20px;
+  font-size: 18px;
+}
+
+/* Header and Navigation */
+header {
+  background-color: #a1887f; /* soft clay */
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 3px solid #8d6e63; /* warm mocha */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+header h1 {
+  font-size: 3em;
+  color: #fff;
+  margin-bottom: 10px;
+  letter-spacing: 1.5px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Nav Wrapper to widen nav area */
+.nav-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+nav {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 16px;
+  padding: 0 30px;
+}
+
+nav a {
+  background-color: #8d6e63;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1em;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  min-width: 120px;
+  text-align: center;
+}
+
+nav a:hover {
+  background-color: #6d4c41;
+  transform: translateY(-2px);
+}
+
+.hero {
+  margin: 50px auto;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  max-height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+.hero p {
+  margin-top: 30px;
+  font-size: 1.4em;
+  color: #4e342e;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Footer */
+footer {
+  margin-top: 70px;
+  text-align: center;
+  font-size: 1em;
+  color: #8d6e63;
+  border-top: 1px solid #d7ccc8;
+  padding-top: 20px;
+}
+
+/* Countries List */
+.countries-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.countries-list div {
+  width: auto; /* wider card */
+  padding: 22px; /* more breathing room */
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.countries-list div:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 14px rgba(0,0,0,0.15);
+}
+
+.countries-list img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+}
+
+
+
+.countries-list a {
+  color: #6d4c41;
+  font-weight: bold;
+  font-size: 1.2em;
+  text-decoration: none;
+}
+
+/* Highlight Featured Country */
+.countries-list .featured {
+  border: 2px solid #8d6e63;
+  box-shadow: 0 0 16px rgba(141, 110, 99, 0.3);
+  transform: scale(1.08);
+}
+
+/* Wonders Section */
+.wonders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.wonder-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.wonder-card:hover {
+  transform: translateY(-5px);
+}
+
+.wonder-card img {
+  width: 100%;
+  height: 320px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.wonder-card h3 {
+  color: #8d6e63;
+  font-size: 1.6em;
+  margin-bottom: 12px;
+}
+
+.wonder-card p {
+  color: #4e342e;
+  font-size: 1.1em;
+}
+
+.wonder-card button {
+  margin-top: 18px;
+  padding: 10px 18px;
+  background-color: #8d6e63;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+.wonder-card button:hover {
+  background-color: #6d4c41;
+}
+
+/* Extra Info Section */
+.extra-info {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f9f6f3;
+  border-left: 4px solid #8d6e63;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+  color: #5c4433;
+  font-size: 1em;
+}
+
+/* === Index Page Additions (No Grid) === */
+
+/* Blog Highlights Section */
+.latest-posts {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.latest-posts h2 {
+  font-size: 2em;
+  color: #6d4c41;
+  margin-bottom: 30px;
+}
+
+.post-preview {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.08);
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.post-preview img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.post-preview h3 {
+  color: #8d6e63;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.post-preview p {
+  color: #4e342e;
+  font-size: 1.1em;
+  margin-bottom: 12px;
+}
+
+.post-preview a {
+  color: #6d4c41;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+.post-preview a:hover {
+  text-decoration: underline;
+}
+
+/* Mission Statement Section */
+.mission {
+  margin-top: 70px;
+  background-color: #f9f6f3;
+  padding: 40px 30px;
+  border-left: 6px solid #8d6e63;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mission h2 {
+  font-size: 2em;
+  color: #6d4c41;
+  margin-bottom: 20px;
+}
+
+.mission blockquote {
+  font-style: italic;
+  font-size: 1.3em;
+  color: #5c4433;
+  margin-bottom: 20px;
+}
+
+.mission p {
+  font-size: 1.1em;
+  color: #4e342e;
+}
+
+/* Newsletter Signup Section */
+.newsletter {
+  margin-top: 60px;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 14px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.08);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.newsletter h2 {
+  font-size: 2em;
+  color: #6d4c41;
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  font-size: 1.2em;
+  color: #4e342e;
+  margin-bottom: 30px;
+}
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.newsletter input[type="email"] {
+  padding: 12px 20px;
+  font-size: 1em;
+  border: 2px solid #d7ccc8;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.newsletter button {
+  padding: 12px 24px;
+  background-color: #8d6e63;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter button:hover {
+  background-color: #6d4c41;
+}
+
+
+.extra-info ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.extra-info li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Hidden class for toggling */
+.hidden {
+  display: none;
+}
+
+/* Blog Posts */
+.blog-posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.blog-posts article {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.blog-posts img {
+  width: 100%;
+  height: 440px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.blog-posts h3 {
+  color: #8d6e63;
+  font-size: 1.6em;
+  margin-bottom: 12px;
+}
+
+.blog-posts span {
+  font-size: 1em;
+  color: #a1887f;
+}
+
+.blog-posts a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #8d6e63;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+.blog-posts a:hover {
+  text-decoration: underline;
+}
+
+/* Travel Tips */
+.tips ul {
+  margin-top: 30px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.tips li {
+  background-color: #ffffff;
+  margin-bottom: 18px;
+  padding: 20px;
+  border-left: 6px solid #8d6e63;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  color: #4e342e;
+  font-size: 1.1em;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  nav a {
+    width: 80%;
+    text-align: center;
+  }
+
+  .countries-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero img {
+    max-height: 250px;
+  }
+
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brazil | Illusventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Brazil</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="countries.html">Countries</a>
+      <a href="blog.html">Blog</a>
+      <a href="tips.html">Travel Tips</a>
+    </nav>
+  </header>
+
+  <section class="wonders">
+    <div class="wonder-card">
+      <img src="https://transcode-v2.app.engoo.com/image/fetch/f_auto,c_limit,w_1280,h_800,dpr_1/https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/6XY2BQvQLh8Rtjop9TTPcQ.jpeg" alt="Christ the Redeemer" />
+      <h3>Christ the Redeemer</h3>
+      <p>One of the New Seven Wonders of the World, this Art Deco statue of Jesus Christ overlooks Rio de Janeiro from atop Mount Corcovado.</p>
+      <button onclick="toggleInfo('redeemer')">More Info</button>
+      <div id="redeemer" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The statue stands 30 meters tall with arms stretching 28 meters wide.</li>
+          <li><strong>History:</strong> Completed in 1931, it was designed by Heitor da Silva Costa and sculpted by Paul Landowski. It symbolizes peace and unity, and was consecrated with a chapel in 2006.</li>
+          <li><strong>Tip:</strong> Visit early or late in the day to avoid crowds and catch stunning views of Rio.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Hotel Fasano Rio</strong> – 3.2 km  
+            <br>⭐ 4.8 | 💰 From $320/night
+          </li>
+          <li>
+            <strong>Yoo2 Rio de Janeiro</strong> – 2.9 km  
+            <br>⭐ 4.5 | 💰 From $180/night
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://onetreeplanted.org/cdn/shop/articles/amazon-rainforest-facts_2000x.jpg?v=1631742424" alt="Amazon Rainforest" />
+      <h3>Amazon Rainforest</h3>
+      <p>The largest tropical rainforest on Earth, home to unmatched biodiversity and ancient indigenous cultures.</p>
+      <button onclick="toggleInfo('amazon')">More Info</button>
+      <div id="amazon" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The Amazon contains over 390 billion trees across 16,000 species.</li>
+          <li><strong>History:</strong> Human habitation dates back over 11,000 years. The rainforest spans nine countries, with 60% in Brazil. It plays a vital role in global climate regulation.</li>
+          <li><strong>Tip:</strong> Explore by riverboat or eco-lodge for immersive wildlife experiences.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Amazon Ecopark Jungle Lodge</strong> – near Manaus  
+            <br>⭐ 4.4 | 💰 From $150/night
+          </li>
+          <li>
+            <strong>Juma Amazon Lodge</strong> – 100 km from Manaus  
+            <br>⭐ 4.6 | 💰 From $190/night
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://www.artisansofleisure.com/wp-content/uploads/2022/03/Argentina_private-Igauzu-Falls-tours-2.jpg" alt="Iguazu Falls" />
+      <h3>Iguazu Falls</h3>
+      <p>A breathtaking chain of 275 waterfalls straddling the border of Brazil and Argentina, set in lush rainforest.</p>
+      <button onclick="toggleInfo('iguazu')">More Info</button>
+      <div id="iguazu" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The falls are taller than Niagara and wider than Victoria Falls.</li>
+          <li><strong>History:</strong> Formed by volcanic activity over 100 million years ago, the falls were first recorded by Spanish explorer Álvar Núñez Cabeza de Vaca in 1541.</li>
+          <li><strong>Tip:</strong> Visit both Brazilian and Argentine sides for panoramic and immersive views.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Belmond Hotel das Cataratas</strong> – inside Iguaçu National Park  
+            <br>⭐ 4.9 | 💰 From $400/night
+          </li>
+          <li>
+            <strong>Sanma Hotel</strong> – 1.2 km  
+            <br>⭐ 4.5 | 💰 From $160/night
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+<footer>
+    <p>Created by Illustrisimo | Midterm Act 1 - Travel Theme </p>
+  </footer>
+
+  <script>
+    function toggleInfo(id) {
+      const info = document.getElementById(id);
+      info.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Egypt | Illusventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Egypt</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="countries.html">Countries</a>
+      <a href="blog.html">Blog</a>
+      <a href="tips.html">Travel Tips</a>
+    </nav>
+  </header>
+  <section class="wonders">
+    <div class="wonder-card">
+      <img src="https://lp-cms-production.imgix.net/2020-11/GettyRF_1085205362.jpg?auto=format,compress&q=72&w=1440&h=810&fit=crop" alt="Pyramids of Giza" />
+      <h3>Pyramids of Giza</h3>
+      <p>Ancient wonders of the world, these monumental tombs have stood for over 4,500 years on the edge of Cairo.</p>
+      <button onclick="toggleInfo('giza')">More Info</button>
+      <div id="giza" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The Great Pyramid was the tallest man-made structure for over 3,800 years.</li>
+          <li><strong>History:</strong> Built during Egypt’s Fourth Dynasty (c. 2575–c. 2465 BCE), the pyramids of Khufu, Khafre, and Menkaure were royal tombs aligned with the stars and cardinal directions. They were part of a vast necropolis that included mortuary temples and smaller pyramids for queens.</li>
+          <li><strong>Tip:</strong> Visit early morning or sunset for cooler temperatures and dramatic lighting.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Marriott Mena House</strong> – 0.5 km  
+            <br>⭐ 4.7 | 💰 From $220/night  
+          </li>
+          <li>
+            <strong>Pyramids View Inn</strong> – 0.3 km  
+            <br>⭐ 4.3 | 💰 From $85/night  
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://www.pyramidsdaytour.com/wp-content/uploads/2025/07/Nile-River-Egypt.jpg" alt="Nile River" />
+      <h3>Nile River</h3>
+      <p>The lifeblood of Egypt, the Nile offers scenic cruises, ancient temples, and timeless landscapes from Luxor to Aswan.</p>
+      <button onclick="toggleInfo('nile')">More Info</button>
+      <div id="nile" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> The Nile is approximately 6,650 km long and was historically considered the longest river in the world.</li>
+          <li><strong>History:</strong> The Nile shaped Egyptian civilization for millennia. Its annual floods enriched the soil, enabling agriculture and settlement. Ancient Egyptians revered it as sacred, calling it “Iteru” and associating it with gods like Hapy and Osiris.</li>
+          <li><strong>Tip:</strong> Take a felucca ride at sunset for a peaceful experience.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Sofitel Winter Palace Luxor</strong> – 0.4 km  
+            <br>⭐ 4.6 | 💰 From $180/night  
+          </li>
+          <li>
+            <strong>Mövenpick Resort Aswan</strong> – 0.6 km  
+            <br>⭐ 4.5 | 💰 From $160/night  
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="wonder-card">
+      <img src="https://deih43ym53wif.cloudfront.net/large_small-temple-nefertari-abu-simbel-egypt-shutterstock_316975655_7e6f6f0b14.jpeg" alt="Abu Simbel Temples" />
+      <h3>Abu Simbel Temples</h3>
+      <p>Majestic rock-cut temples built by Ramses II, relocated to avoid flooding from the Aswan High Dam.</p>
+      <button onclick="toggleInfo('abusimbel')">More Info</button>
+      <div id="abusimbel" class="extra-info hidden">
+        <ul>
+          <li><strong>Fun Fact:</strong> Twice a year, sunlight illuminates the temple’s inner sanctuary—on February 22 and October 22.</li>
+          <li><strong>History:</strong> Carved in the 13th century BCE, the Great Temple honors Ramses II and the gods Amun-Re and Re-Horakhte. The smaller temple is dedicated to Queen Nefertari and the goddess Hathor. In the 1960s, UNESCO led a massive relocation project to save the temples from submersion due to the Aswan High Dam.</li>
+          <li><strong>Tip:</strong> Time your visit for the solar alignment dates for a magical experience.</li>
+          <li><strong>Nearby Hotels:</strong></li>
+          <li>
+            <strong>Seti Abu Simbel Lake Resort</strong> – 0.8 km  
+            <br>⭐ 4.4 | 💰 From $140/night
+          </li>
+          <li>
+            <strong>Eskaleh Nubian Ecolodge</strong> – 1.2 km  
+            <br>⭐ 4.2 | 💰 From $95/night
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Illustrisimo | Midterm Act 1 - Travel Theme </p>
+  </footer>
+
+  <script>
+    function toggleInfo(id) {
+      const info = document.getElementById(id);
+      info.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
